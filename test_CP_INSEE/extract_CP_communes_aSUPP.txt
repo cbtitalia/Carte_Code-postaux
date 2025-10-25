@@ -1,0 +1,15 @@
+01630;Belfort
+90000;Cravanche
+90850;Cravanche
+90300;Lepuix
+68378;Wolfersdorf
+90300;Évette-Salbert
+90300;Pérouse
+79576;Weil
+25250;Santoche
+70220;Fougerolles-Saint-Valbert
+25250;Colombier-Châtelot
+25490;Beaucourt
+68390;Ottmarsheim
+70290;Miellin
+90009;Belfort
