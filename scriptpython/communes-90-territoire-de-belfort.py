@@ -5,16 +5,16 @@ import os
 # Définition des chemins primaires (D:) et de secours (C:)
 paths = {
     'csv': [
-        r"D:\01_Documents\013_Doc_Stan\Perso\10_Velo\_Python_Garmin\Carte_Code-postaux\test_CP_INSEE\extract_CP_commune_INSEE.csv",
-        r"C:\Users\cbtit\Documents\013_Doc_Stan\Perso\10_Velo\_Python_Garmin\Carte_Code-postaux\test_CP_INSEE\extract_CP_commune_INSEE.csv"
+        r"D:\01_Documents\025_Projet_Python\Carte_Code-postaux\CP_INSEE\extract_CP_commune_INSEE.csv",
+        r"C:\Users\cbtit\Documents\025_Projet_Python\Carte_Code-postaux\CP_INSEE\extract_CP_commune_INSEE.csv"
     ],
     'geojson': [
-        r"D:\01_Documents\013_Doc_Stan\Perso\10_Velo\_Python_Garmin\Carte_Code-postaux\Referentiel\Carte_polygone\communes-90-territoire-de-belfort.geojson",
-        r"C:\Users\cbtit\Documents\013_Doc_Stan\Perso\10_Velo\_Python_Garmin\Carte_Code-postaux\Referentiel\Carte_polygone\communes-90-territoire-de-belfort.geojson"
+        r"D:\01_Documents\025_Projet_Python\Carte_Code-postaux\Referentiel\Carte_polygone\communes-90-territoire-de-belfort.geojson",
+        r"C:\Users\cbtit\Documents\025_Projet_Python\Carte_Code-postaux\Referentiel\Carte_polygone\communes-90-territoire-de-belfort.geojson"
     ],
     'output': [
-        r"D:\01_Documents\013_Doc_Stan\Perso\10_Velo\_Python_Garmin\Carte_Code-postaux\Referentiel\Carte_GARMIN_coloree\Garmin-communes-90-territoire-de-belfort.geojson",
-        r"C:\Users\cbtit\Documents\013_Doc_Stan\Perso\10_Velo\_Python_Garmin\Carte_Code-postaux\Referentiel\Carte_GARMIN_coloree\Garmin-communes-90-territoire-de-belfort.geojson"
+        r"D:\01_Documents\025_Projet_Python\Carte_Code-postaux\Referentiel\Carte_GARMIN_coloree\Garmin-communes-90-territoire-de-belfort.geojson",
+        r"C:\Users\cbtit\Documents\025_Projet_Python\Carte_Code-postaux\Referentiel\Carte_GARMIN_coloree\Garmin-communes-90-territoire-de-belfort.geojson"
     ]
 }
 

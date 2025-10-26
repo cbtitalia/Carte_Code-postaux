@@ -5,20 +5,20 @@ import os
 # Définition des chemins primaires (D:) et de secours (C:)
 paths = {
     'source': [
-        r"D:\01_Documents\013_Doc_Stan\Perso\10_Velo\_Python_Garmin\Carte_Code-postaux\test_CP_INSEE\extract_CP_communes.csv",
-        r"C:\Users\cbtit\Documents\013_Doc_Stan\Perso\10_Velo\_Python_Garmin\Carte_Code-postaux\test_CP_INSEE\extract_CP_communes.csv"
+        r"D:\01_Documents\025_Projet_Python\Carte_Code-postaux\CP_INSEE\extract_CP_communes.csv",
+        r"C:\Users\cbtit\Documents\025_Projet_Python\Carte_Code-postaux\CP_INSEE\extract_CP_communes.csv"
     ],
     'base': [
-        r"D:\01_Documents\013_Doc_Stan\Perso\10_Velo\_Python_Garmin\Carte_Code-postaux\Referentiel\base-officielle-des-codes-postaux.csv",
-        r"C:\Users\cbtit\Documents\013_Doc_Stan\Perso\10_Velo\_Python_Garmin\Carte_Code-postaux\Referentiel\base-officielle-des-codes-postaux.csv"
+        r"D:\01_Documents\025_Projet_Python\Carte_Code-postaux\Referentiel\base-officielle-des-codes-postaux.csv",
+        r"C:\Users\cbtit\Documents\025_Projet_Python\Carte_Code-postaux\Referentiel\base-officielle-des-codes-postaux.csv"
     ],
     'output': [
-        r"D:\01_Documents\013_Doc_Stan\Perso\10_Velo\_Python_Garmin\Carte_Code-postaux\test_CP_INSEE\extract_CP_commune_INSEE.csv",
-        r"C:\Users\cbtit\Documents\013_Doc_Stan\Perso\10_Velo\_Python_Garmin\Carte_Code-postaux\test_CP_INSEE\extract_CP_commune_INSEE.csv"
+        r"D:\01_Documents\025_Projet_Python\Carte_Code-postaux\CP_INSEE\extract_CP_commune_INSEE.csv",
+        r"C:\Users\cbtit\Documents\025_Projet_Python\Carte_Code-postaux\CP_INSEE\extract_CP_commune_INSEE.csv"
     ],
     'error': [
-        r"D:\01_Documents\013_Doc_Stan\Perso\10_Velo\_Python_Garmin\Carte_Code-postaux\Referentiel\extract_CP_commune_INSEE_erreurs.csv",
-        r"C:\Users\cbtit\Documents\013_Doc_Stan\Perso\10_Velo\_Python_Garmin\Carte_Code-postaux\Referentiel\extract_CP_commune_INSEE_erreurs.csv"
+        r"D:\01_Documents\025_Projet_Python\Carte_Code-postaux\Referentiel\extract_CP_commune_INSEE_erreurs.csv",
+        r"C:\Users\cbtit\Documents\025_Projet_Python\Carte_Code-postaux\Referentiel\extract_CP_commune_INSEE_erreurs.csv"
     ]
 }
 

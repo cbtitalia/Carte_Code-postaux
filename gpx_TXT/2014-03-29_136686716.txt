@@ -1,0 +1,73 @@
+2km_[1;33mBELFORT[0m_365m
+3km_[1;33mCRAVANCHE[0m_394m
+3km_[1;33mBELFORT[0m_409m
+4km_[1;33mCRAVANCHE[0m_423m
+5km_[1;33mESSERT[0m_401m
+9km_[1;33mCHÂLONVILLARS[0m_382m
+10km_[1;33mMANDREVILLARS[0m_378m
+13km_[1;33mCHAGEY[0m_356m
+17km_[1;33mLUZE[0m_427m
+17km_[1;33mBELVERNE[0m_458m
+17km_[1;33mLUZE[0m_465m
+22km_[1;33mBELVERNE[0m_396m
+28km_[1;33mLOMONT[0m_366m
+32km_[1;33mMOFFANS-ET-VACHERESSE[0m_306m
+34km_[1;33mLYOFFANS[0m_302m
+36km_[1;33mANDORNAY[0m_315m
+37km_[1;33mCLAIREGOUTTE[0m_324m
+40km_[1;33mMAGNY-DANIGON[0m_337m
+45km_[1;33mRONCHAMP[0m_340m
+50km_[1;33mCHAMPAGNEY[0m_375m
+54km_[1;33mPLANCHER-BAS[0m_428m
+58km_[1;33mAUXELLES-BAS[0m_503m
+58km_[1;33mAUXELLES-HAUT[0m_554m
+59km_[1;33mAUXELLES-BAS[0m_510m
+62km_[1;33mGIROMAGNY[0m_485m
+64km_[1;33mROUGEGOUTTE[0m_450m
+66km_[1;33mCHAUX[0m_424m
+71km_[1;33mSERMAMAGNY[0m_393m
+74km_[1;33mVALDOIE[0m_379m
+74km_[1;33mBELFORT[0m_371m
+74km_[1;33mOFFEMONT[0m_365m
+
+========================================
+
+Communes traversées :
+- Belfort (90000)
+- Cravanche (90300)
+- Cravanche (90000)
+- Essert (90850)
+- Châlonvillars (70400)
+- Mandrevillars (70400)
+- Chagey (70400)
+- Luze (70400)
+- Belverne (70400)
+- Lomont (70200)
+- Moffans-et-Vacheresse (70200)
+- Lyoffans (70200)
+- Andornay (70200)
+- Clairegoutte (70200)
+- Magny-Danigon (70200)
+- Ronchamp (70250)
+- Champagney (70290)
+- Plancher-Bas (70290)
+- Auxelles-Bas (90200)
+- Auxelles-Haut (90200)
+- Giromagny (90200)
+- Rougegoutte (90200)
+- Chaux (90330)
+- Sermamagny (90300)
+- Valdoie (90300)
+- Offemont (90300)
+
+========================================
+
+Pour intégration Strava :
+
+Belfort, Cravanche, Cravanche, Essert, Châlonvillars, Mandrevillars, Chagey, Luze, Belverne, Lomont, Moffans-et-Vacheresse, Lyoffans, Andornay, Clairegoutte, Magny-Danigon, Ronchamp, Champagney, Plancher-Bas, Auxelles-Bas, Auxelles-Haut, Giromagny, Rougegoutte, Chaux, Sermamagny, Valdoie, Offemont
+
+========================================
+
+Pour integration Notes dans Garmin
+
+2km_[1;33mBELFORT[0m_365m\n3km_[1;33mCRAVANCHE[0m_394m\n3km_[1;33mBELFORT[0m_409m\n4km_[1;33mCRAVANCHE[0m_423m\n5km_[1;33mESSERT[0m_401m\n9km_[1;33mCHÂLONVILLARS[0m_382m\n10km_[1;33mMANDREVILLARS[0m_378m\n13km_[1;33mCHAGEY[0m_356m\n17km_[1;33mLUZE[0m_427m\n17km_[1;33mBELVERNE[0m_458m\n17km_[1;33mLUZE[0m_465m\n22km_[1;33mBELVERNE[0m_396m\n28km_[1;33mLOMONT[0m_366m\n32km_[1;33mMOFFANS-ET-VACHERESSE[0m_306m\n34km_[1;33mLYOFFANS[0m_302m\n36km_[1;33mANDORNAY[0m_315m\n37km_[1;33mCLAIREGOUTTE[0m_324m\n40km_[1;33mMAGNY-DANIGON[0m_337m\n45km_[1;33mRONCHAMP[0m_340m\n50km_[1;33mCHAMPAGNEY[0m_375m\n54km_[1;33mPLANCHER-BAS[0m_428m\n58km_[1;33mAUXELLES-BAS[0m_503m\n58km_[1;33mAUXELLES-HAUT[0m_554m\n59km_[1;33mAUXELLES-BAS[0m_510m\n62km_[1;33mGIROMAGNY[0m_485m\n64km_[1;33mROUGEGOUTTE[0m_450m\n66km_[1;33mCHAUX[0m_424m\n71km_[1;33mSERMAMAGNY[0m_393m\n74km_[1;33mVALDOIE[0m_379m\n74km_[1;33mBELFORT[0m_371m\n74km_[1;33mOFFEMONT[0m_365m

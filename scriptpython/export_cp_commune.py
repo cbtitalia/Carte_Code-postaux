@@ -4,11 +4,11 @@ import csv
 from glob import glob
 
 # Définition des chemins primaires et de secours
-primary_input = r"D:\01_Documents\013_Doc_Stan\Perso\10_Velo\_Python_Garmin\Carte_Code-postaux\gpx_TXT"
-backup_input = r"C:\Users\cbtit\Documents\013_Doc_Stan\Perso\10_Velo\_Python_Garmin\Carte_Code-postaux\gpx_TXT"
+primary_input = r"D:\01_Documents\025_Projet_Python\Carte_Code-postaux\gpx_TXT"
+backup_input = r"C:\Users\cbtit\Documents\025_Projet_Python\Carte_Code-postaux\gpx_TXT"
 
-primary_output = r"D:\01_Documents\013_Doc_Stan\Perso\10_Velo\_Python_Garmin\Carte_Code-postaux\test_CP_INSEE"
-backup_output = r"C:\Users\cbtit\Documents\013_Doc_Stan\Perso\10_Velo\_Python_Garmin\Carte_Code-postaux\test_CP_INSEE"
+primary_output = r"D:\01_Documents\025_Projet_Python\Carte_Code-postaux\CP_INSEE"
+backup_output = r"C:\Users\cbtit\Documents\025_Projet_Python\Carte_Code-postaux\test_CP_INSEE"
 
 # Sélection automatique du chemin disponible
 input_dir = primary_input if os.path.exists(primary_input) else backup_input

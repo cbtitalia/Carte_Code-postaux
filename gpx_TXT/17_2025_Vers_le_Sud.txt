@@ -1,0 +1,73 @@
+3km_Belfort_359m
+5km_Danjoutin_348m
+7km_Andelnans_344m
+7km_Sevenans_340m
+8km_Dorans_340m
+9km_Bermont_339m
+12km_Trévenans_332m
+14km_Dambenois_328m
+16km_Brognard_325m
+17km_Allenjoie_330m
+20km_Étupes_320m
+22km_Exincourt_318m
+25km_Montbéliard_318m
+26km_Courcelles-lès-Montbéliard_312m
+26km_Sainte-Suzanne_324m
+29km_Bart_319m
+31km_Dung_333m
+33km_Allondans_336m
+35km_Issans_337m
+36km_Raynans_352m
+38km_Laire_375m
+42km_Héricourt_351m
+46km_Luze_346m
+48km_Échenans-sous-Mont-Vaudois_371m
+49km_Mandrevillars_368m
+51km_Buc_375m
+52km_Urcerey_380m
+55km_Bavilliers_365m
+56km_Danjoutin_359m
+
+========================================
+
+Communes traversées :
+- Belfort (90000)
+- Danjoutin (90400)
+- Andelnans (90400)
+- Sevenans (90400)
+- Dorans (90400)
+- Bermont (90400)
+- Trévenans (90400)
+- Dambenois (25600)
+- Brognard (25600)
+- Allenjoie (25490)
+- Étupes (25460)
+- Exincourt (25400)
+- Montbéliard (25200)
+- Courcelles-lès-Montbéliard (25420)
+- Sainte-Suzanne (25630)
+- Bart (25420)
+- Dung (25550)
+- Allondans (25550)
+- Issans (25550)
+- Raynans (25550)
+- Laire (25550)
+- Héricourt (70400)
+- Luze (70400)
+- Échenans-sous-Mont-Vaudois (70400)
+- Mandrevillars (70400)
+- Buc (90800)
+- Urcerey (90800)
+- Bavilliers (90800)
+
+========================================
+
+Pour intégration Strava :
+
+Belfort, Danjoutin, Andelnans, Sevenans, Dorans, Bermont, Trévenans, Dambenois, Brognard, Allenjoie, Étupes, Exincourt, Montbéliard, Courcelles-lès-Montbéliard, Sainte-Suzanne, Bart, Dung, Allondans, Issans, Raynans, Laire, Héricourt, Luze, Échenans-sous-Mont-Vaudois, Mandrevillars, Buc, Urcerey, Bavilliers
+
+========================================
+
+Pour integration Notes dans Garmin
+
+3km_Belfort_359m\n5km_Danjoutin_348m\n7km_Andelnans_344m\n7km_Sevenans_340m\n8km_Dorans_340m\n9km_Bermont_339m\n12km_Trévenans_332m\n14km_Dambenois_328m\n16km_Brognard_325m\n17km_Allenjoie_330m\n20km_Étupes_320m\n22km_Exincourt_318m\n25km_Montbéliard_318m\n26km_Courcelles-lès-Montbéliard_312m\n26km_Sainte-Suzanne_324m\n29km_Bart_319m\n31km_Dung_333m\n33km_Allondans_336m\n35km_Issans_337m\n36km_Raynans_352m\n38km_Laire_375m\n42km_Héricourt_351m\n46km_Luze_346m\n48km_Échenans-sous-Mont-Vaudois_371m\n49km_Mandrevillars_368m\n51km_Buc_375m\n52km_Urcerey_380m\n55km_Bavilliers_365m\n56km_Danjoutin_359m

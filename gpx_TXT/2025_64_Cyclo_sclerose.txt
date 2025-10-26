@@ -1,0 +1,99 @@
+3km_Belfort_359m
+6km_Danjoutin_364m
+7km_Andelnans_379m
+11km_Meroux-Moval_355m
+14km_Charmois_340m
+15km_Autrechêne_333m
+17km_Brebotte_342m
+21km_Bretagne_357m
+21km_Montreux-Jeune_367m
+25km_Chavannes-les-Grands_372m
+26km_Chavanatte_373m
+30km_Suarce_394m
+31km_Florimont_397m
+32km_Faverois_406m
+32km_Florimont_402m
+35km_Faverois_388m
+37km_Joncherey_366m
+38km_Thiancourt_351m
+43km_Grandvillars_355m
+45km_Fêche-l'Église_381m
+46km_Badevel_355m
+50km_Dampierre-les-Bois_371m
+50km_Beaucourt_402m
+50km_Dampierre-les-Bois_402m
+50km_Beaucourt_391m
+54km_Dasle_400m
+57km_Montbouton_531m
+58km_Vandoncourt_593m
+61km_Abbévillers_591m
+65km_Croix_602m
+68km_Villars-le-Sec_583m
+70km_Saint-Dizier-l'Évêque_521m
+72km_Lebetain_425m
+72km_Boncourt_392m
+75km_Delle_385m
+78km_Thiancourt_378m
+83km_Grandvillars_353m
+83km_Morvillars_388m
+85km_Froidefontaine_357m
+86km_Charmois_331m
+91km_Bourogne_354m
+93km_Meroux-Moval_356m
+95km_Sevenans_357m
+95km_Bermont_343m
+96km_Sevenans_341m
+97km_Andelnans_344m
+100km_Danjoutin_349m
+
+========================================
+
+Communes traversées :
+- Belfort (90000)
+- Danjoutin (90400)
+- Andelnans (90400)
+- Meroux-Moval (90400)
+- Charmois (90140)
+- Autrechêne (90140)
+- Brebotte (90140)
+- Bretagne (90130)
+- Montreux-Jeune (68210)
+- Chavannes-les-Grands (90100)
+- Chavanatte (90100)
+- Suarce (90100)
+- Florimont (90100)
+- Faverois (90100)
+- Joncherey (90100)
+- Thiancourt (90100)
+- Grandvillars (90600)
+- Fêche-l'Église (90100)
+- Badevel (25490)
+- Dampierre-les-Bois (25490)
+- Beaucourt (90500)
+- Dasle (25230)
+- Montbouton (90500)
+- Vandoncourt (25230)
+- Abbévillers (25310)
+- Croix (90100)
+- Villars-le-Sec (90100)
+- Saint-Dizier-l'Évêque (90100)
+- Lebetain (90100)
+- Boncourt (2926)
+- Delle (90100)
+- Morvillars (90120)
+- Froidefontaine (90140)
+- Bourogne (90140)
+- Sevenans (90400)
+- Bermont (90400)
+
+========================================
+
+Pour intégration Strava :
+
+Belfort, Danjoutin, Andelnans, Meroux-Moval, Charmois, Autrechêne, Brebotte, Bretagne, Montreux-Jeune, Chavannes-les-Grands, Chavanatte, Suarce, Florimont, Faverois, Joncherey, Thiancourt, Grandvillars, Fêche-l'Église, Badevel, Dampierre-les-Bois, Beaucourt, Dasle, Montbouton, Vandoncourt, Abbévillers, Croix, Villars-le-Sec, Saint-Dizier-l'Évêque, Lebetain, Boncourt, Delle, Morvillars, Froidefontaine, Bourogne, Sevenans, Bermont
+
+========================================
+
+Pour integration Notes dans Garmin
+
+3km_Belfort_359m\n6km_Danjoutin_364m\n7km_Andelnans_379m\n11km_Meroux-Moval_355m\n14km_Charmois_340m\n15km_Autrechêne_333m\n17km_Brebotte_342m\n21km_Bretagne_357m\n21km_Montreux-Jeune_367m\n25km_Chavannes-les-Grands_372m\n26km_Chavanatte_373m\n30km_Suarce_394m\n31km_Florimont_397m\n32km_Faverois_406m\n32km_Florimont_402m\n35km_Faverois_388m\n37km_Joncherey_366m\n38km_Thiancourt_351m\n43km_Grandvillars_355m\n45km_Fêche-l'Église_381m\n46km_Badevel_355m\n50km_Dampierre-les-Bois_371m\n50km_Beaucourt_402m\n50km_Dampierre-les-Bois_402m\n50km_Beaucourt_391m\n54km_Dasle_400m\n57km_Montbouton_531m\n58km_Vandoncourt_593m\n61km_Abbévillers_591m\n65km_Croix_602m\n68km_Villars-le-Sec_583m\n70km_Saint-Dizier-l'Évêque_521m\n72km_Lebetain_425m\n72km_Boncourt_392m\n75km_Delle_385m\n78km_Thiancourt_378m\n83km_Grandvillars_353m\n83km_Morvillars_388m\n85km_Froidefontaine_357m\n86km_Charmois_331m\n91km_Bourogne_354m\n93km_Meroux-Moval_356m\n95km_Sevenans_357m\n95km_Bermont_343m\n96km_Sevenans_341m\n97km_Andelnans_344m\n100km_Danjoutin_349m
